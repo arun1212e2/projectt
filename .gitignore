@@ -1,0 +1,66 @@
+# Git ignore file for SecureAccessX
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Build files
+dist/
+build/
+*.bundle.js
+*.chunk.js
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+logs/
+*.log
+lerna-debug.log
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Testing
+coverage/
+.nyc_output/
+
+# Uploaded files (keep directory but ignore contents)
+/backend/uploads/*
+!/backend/uploads/.gitkeep
+
+# Encrypted vault (keep directory but ignore contents)
+/backend/secure-vault/*
+!/backend/secure-vault/.gitkeep
+
+# React specific
+/frontend/build
+/frontend/.env.local
+/frontend/.env.development.local
+/frontend/.env.test.local
+/frontend/.env.production.local
+
+# Extension
+/extension/images/
+*.crx
+*.pem
+
+# Misc
+*.orig
+*.rej
+*.patch
